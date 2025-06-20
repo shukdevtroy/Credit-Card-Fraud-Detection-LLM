@@ -459,7 +459,7 @@ with gr.Blocks(title="🚨 Fraud Detection System", theme=gr.themes.Soft()) as d
             prediction_output = gr.Textbox(label="🎯 Prediction", interactive=False)
             fraud_prob_output = gr.Textbox(label="📈 Fraud Probability", interactive=False)
             risk_level_output = gr.Textbox(label="⚠️ Risk Level", interactive=False)
-            risk_meter_output = gr.Textbox(label="📊 Risk Meter", interactive=False, font_family="monospace")
+            risk_meter_output = gr.Textbox(label="📊 Risk Meter", interactive=False)
             detailed_scores_output = gr.Textbox(label="🔍 Detailed Scores", interactive=False, lines=4)
             summary_output = gr.Textbox(label="📋 Summary", interactive=False, lines=6)
     
